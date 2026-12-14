@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N-Vite | Omer Abdul Rehman</title>
+<meta name="description" content="Choose an invitation design, make it yours, then have it printed or email it to the whole guest list. My final-year project for a BS in Software Engineering.">
+<link rel="canonical" href="https://consultomer.github.io/N-Vite/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="N-Vite">
+<meta property="og:description" content="Choose an invitation design, make it yours, then have it printed or email it to the whole guest list. My final-year project for a BS in Software Engineering.">
+<meta property="og:url" content="https://consultomer.github.io/N-Vite/">
+<link rel="icon" type="image/svg+xml" href="https://consultomer.github.io/assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="https://consultomer.github.io/" aria-label="Omer Abdul Rehman, home">OAR</a>
+  <nav aria-label="Site"><a href="https://consultomer.github.io/#projects">All projects</a><a href="https://github.com/consultomer/N-Vite">GitHub</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+  <h1>N-Vite</h1>
+  <p class="lede">Choose an invitation design, make it yours, then have it printed or email it to the whole guest list. My final-year project for a BS in Software Engineering.</p>
+  <p class="stack">PHP 8.1, Laravel 10, MySQL, Blade, Bootstrap</p>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/consultomer/N-Vite">View source</a>
+    <a class="btn" href="https://github.com/consultomer/N-Vite/blob/main/README.md">Read the docs</a>
+  </div>
+
+</div></div>
+<section><div class="wrap">
+<h2>One card, two ways to send it</h2>
+<div class="cols"><div><h3>Printed</h3><p>The customer gives a delivery address and chooses card or cash on delivery. The admin updates the order as it moves along.</p></div><div><h3>Digital</h3><p>The customer enters guest names and email addresses. Each guest is emailed the invitation with the card image attached.</p></div></div>
+</div></section>
+<section><div class="wrap">
+<h2>For customers</h2>
+<ul class="list">
+  <li><h3>Browse</h3><p>Designs are grouped into categories and subcategories, such as weddings, birthdays and corporate events.</p></li>
+  <li><h3>Personalize</h3><p>Cards are edited and previewed in the browser, and the finished image is saved with the order.</p></li>
+  <li><h3>Order</h3><p>A cart, a checkout and an order history for signed-in customers.</p></li>
+</ul>
+</div></section>
+<section><div class="wrap">
+<h2>For the shop owner</h2>
+<ul class="list">
+  <li><h3>Catalogue</h3><p>Add, edit and remove categories and card designs, including image uploads.</p></li>
+  <li><h3>Orders and messages</h3><p>See every order, update its status, and read messages from the contact form.</p></li>
+  <li><h3>Separate admin accounts</h3><p>Admins have their own table, login and middleware, apart from customer accounts.</p></li>
+</ul>
+</div></section>
+<section><div class="wrap">
+<h2>Run it locally</h2>
+<p>You need PHP 8.1 or newer, Composer and MySQL. Add your database and mail settings to <code>.env</code> before running the migrations.</p>
+<pre tabindex="0"><code>git clone https://github.com/consultomer/N-Vite.git
+cd N-Vite
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+php artisan storage:link
+php artisan serve</code></pre>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Built by <a href="https://consultomer.github.io/">Omer Abdul Rehman</a></span><span><a href="https://github.com/consultomer/N-Vite/issues">Report an issue</a></span></div></footer>
+</body>
+</html>
